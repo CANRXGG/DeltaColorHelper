@@ -4,7 +4,7 @@
 
 [![Platform](https://img.shields.io/badge/Platform-Windows-blue)](https://github.com/yourname/delta-color-assistant)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-1.0.0-orange)]()
+[![Version](https://img.shields.io/badge/Version-3.7.3-orange)]()
 
 ## 📖 简介
 
